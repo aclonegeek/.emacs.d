@@ -17,6 +17,7 @@
                                             flymake-start-on-save-buffer nil)))
   :config
   (setq eglot-autoshutdown t
+        eglot-documentation-renderer #'markdown-ts-view-mode
         eglot-report-progress nil
         eglot-sync-connect 0
         eglot-ignored-server-capabilities '(:documentFormattingProvider
