@@ -33,6 +33,7 @@
 
 ;; C.
 (setq-default c-basic-offset 4)
+(setq c-ts-mode-emacs-sources-support nil)
 
 ;; Python.
 (setq-default python-shell-interpreter "python3"
