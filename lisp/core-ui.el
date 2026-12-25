@@ -31,11 +31,11 @@
   (set-face-attribute 'shr-text nil :inherit nil)
   (setq shr-use-colors nil))
 
-(use-package kusanagi-theme)
-
 ;; Theme
 (add-hook 'after-init-hook (lambda ()
-                             (load-theme 'kusanagi t)))
+                             (use-package au-themes
+                               :init (require-theme 'modus-themes))
+                             (load-theme 'au-bruma-eve t)))
 
 ;; Modeline
 (use-package core-mode-line
